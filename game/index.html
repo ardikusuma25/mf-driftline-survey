@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Driftline Survey — chart the sector before the fuel runs dry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1>DRIFTLINE SURVEY</h1>
+    <p class="tagline">One ship, one sector, ten uncharted planets — and a fuel tank that will not wait.</p>
+  </header>
+
+  <section id="howto">
+    <h2>How to play</h2>
+    <ol>
+      <li><strong>Click a planet</strong> to set course, or fly by hand with the <strong>arrow keys</strong>. Every burn costs fuel.</li>
+      <li>Fly into a planet's ring and press <strong>E</strong> (or the Scan button) to scan it: each scan banks <strong>data</strong> and writes what you found into the survey log.</li>
+      <li>Scanning costs 4 fuel. <strong>Gas giants give 25 fuel back</strong> when skimmed. Chart all ten planets before the tank runs dry.</li>
+    </ol>
+    <button id="startBtn" type="button">Begin the survey</button>
+    <p class="keys">Keyboard: arrows fly, E scans. Mouse: click a planet to set course.</p>
+  </section>
+
+  <section id="play" hidden>
+    <div id="stage">
+      <canvas id="map" width="880" height="605"></canvas>
+      <aside id="panel">
+        <div class="stat">FUEL <span id="fuel">100</span></div>
+        <div id="fuelTrack"><div id="fuelBar"></div></div>
+        <div class="stat">DATA <span id="data">0</span></div>
+        <div class="stat">SCANNED <span id="scanned">0 / 10</span></div>
+        <p id="scanHint"></p>
+        <button id="scanBtn" type="button">Scan (E)</button>
+        <h3>Survey log</h3>
+        <ul id="log"></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="end" hidden>
+    <h2 id="endTitle"></h2>
+    <p id="endStats"></p>
+    <h3>What the survey found</h3>
+    <ul id="endLog"></ul>
+    <button id="againBtn" type="button">Survey again</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

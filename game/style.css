@@ -1,0 +1,63 @@
+:root {
+  --ink: #e8ecff;
+  --deep: #0b1026;
+  --panel: #141b3d;
+  --accent: #ffd76a;
+  --good: #7be495;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--deep);
+  color: var(--ink);
+  font-family: Georgia, 'Times New Roman', serif;
+  display: flex;
+  justify-content: center;
+}
+#app { width: 1180px; max-width: 97vw; padding: 20px 10px 36px; }
+header { text-align: center; border-bottom: 3px double var(--accent); padding-bottom: 10px; }
+h1 { font-size: 44px; letter-spacing: 5px; margin: 4px 0; color: var(--accent); }
+.tagline { font-size: 18px; margin: 4px 0 6px; }
+#howto, #end {
+  margin: 24px auto 0;
+  max-width: 660px;
+  background: var(--panel);
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  padding: 18px 28px 22px;
+  font-size: 18px;
+  line-height: 1.45;
+}
+button {
+  font-family: inherit;
+  font-size: 18px;
+  padding: 9px 22px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: #141b3d;
+  cursor: pointer;
+  font-weight: bold;
+}
+.keys { font-size: 14px; opacity: 0.75; }
+#stage { display: flex; gap: 14px; margin-top: 18px; justify-content: center; }
+#map { border: 2px solid var(--accent); border-radius: 8px; background: #0b1026; }
+#panel {
+  width: 250px;
+  background: var(--panel);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 16px;
+}
+.stat { letter-spacing: 1px; margin: 6px 0 2px; }
+.stat span { font-size: 23px; font-weight: bold; color: var(--accent); margin-left: 6px; }
+#fuelTrack { height: 12px; border: 1px solid var(--ink); border-radius: 6px; overflow: hidden; }
+#fuelBar { height: 100%; width: 100%; background: #1e7d46; }
+#scanHint { font-size: 14px; min-height: 36px; }
+#scanBtn { font-size: 15px; padding: 6px 14px; }
+#panel h3 { margin: 14px 0 6px; font-size: 17px; color: var(--accent); }
+#log { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.4; }
+#log li { margin-bottom: 5px; }
+#endLog { font-size: 16px; line-height: 1.5; }
+#endStats { font-size: 20px; }
